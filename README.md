@@ -1,16 +1,68 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# EduTrack – Student Management Portal
 
-Currently, two official plugins are available:
+## Project Overview
+EduTrack is a React-based Student Management Portal designed to manage student records and courses through a simple and user-friendly interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Student dashboard
+- Display student records
+- Search students by name, email, and city
+- View available courses
+- Filter courses by category
+- Add new courses
+- Select and remove courses
+- Responsive user interface
+- API integration for student data
 
-## React Compiler
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- React.js
+- React Router
+- Context API
+- Vite
+- JSONPlaceholder API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## React Concepts Implemented
+- JSX
+- Reusable Components
+- Props
+- useState
+- useEffect
+- Context API
+- React Router
+- Conditional Rendering
+- Lists and Keys
+- Event Handling
+- Forms and Controlled Inputs
 
-## Expanding the ESLint configuration
+## API Integration
+The project uses the JSONPlaceholder public API to fetch student-related data.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+API URL:
+https://jsonplaceholder.typicode.com/users
+
+## Project Links
+
+GitHub Repository:
+https://github.com/shiza-77/EduTrack
+
+Live Website:
+https://edu-track-two-chi.vercel.app/
+
+## Installation and Setup
+
+1. Clone the repository.
+2. Open the project folder.
+3. Install dependencies:
+
+npm install
+
+4. Start the development server:
+
+npm run dev
+
+## Project Purpose
+This project was developed as part of a React Web Application assignment to demonstrate JavaScript and React concepts through a functional student management portal.
